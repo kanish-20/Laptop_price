@@ -1,0 +1,11 @@
+Brand,Processor,RAM,Storage,GPU,Screen_Size,Price
+Dell,i5,8,512,Yes,15.6,45000
+HP,i7,16,1024,Yes,15.6,75000
+Lenovo,Ryzen 5,8,256,No,14,40000
+Asus,i3,4,256,No,14,30000
+Apple,M1,8,512,Yes,13.3,90000
+Acer,i5,8,512,No,15.6,42000
+Dell,Ryzen 7,16,1024,Yes,15.6,80000
+HP,i5,8,256,No,14,35000
+Lenovo,i7,16,512,Yes,15.6,70000
+Asus,i7,9,32,No,13.6,60000

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Laptop Price Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Laptop Price Prediction</h2>
+        <form method="POST">
+
+            <label>Brand:</label>
+            <select name="brand" required>
+                <option>Dell</option>
+                <option>HP</option>
+                <option>Lenovo</option>
+                <option>Asus</option>
+                <option>Apple</option>
+                <option>Acer</option>
+            </select>
+
+            <label>Processor:</label>
+            <select name="processor" required>
+                <option>i3</option>
+                <option>i5</option>
+                <option>i7</option>
+                <option>Ryzen 5</option>
+                <option>Ryzen 7</option>
+                <option>M1</option>
+            </select>
+
+            <label>RAM (GB):</label>
+            <input type="number" name="ram" min="2" required>
+
+            <label>Storage (GB):</label>
+            <input type="number" name="storage" min="128" required>
+
+            <button type="submit">Predict Price</button>
+        </form>
+
+        {% if prediction %}
+            <h3>Predicted Price: ₹{{ prediction }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>
